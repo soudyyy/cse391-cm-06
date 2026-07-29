@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusMart — JS (Buoi 6)</title>
+    <link rel="stylesheet" href="styles.css" />
+    <base target="_blank" />
+  </head>
+  <body>
+    <header class="cm-header">
+      <h1 data-testid="cm-brand">CampusMart</h1>
+      <nav class="cm-nav" data-testid="cm-nav" aria-label="Menu chinh">
+        <ul>
+          <li><a href="#cat">Trang chu</a></li>
+          <li><a href="#products">San pham</a></li>
+          <li><a href="#about">Gioi thieu</a></li>
+          <li><a href="#subscribe">Dang ky</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="cm-main" id="main-content">
+      <section class="cm-hero" id="hero">
+        <h2>Do choi cong nghe cho sinh vien</h2>
+        <a href="#products" class="cm-btn">Xem catalog</a>
+      </section>
+
+      <section id="stats" data-testid="cm-stats" aria-live="polite"></section>
+
+      <section id="cat" aria-labelledby="cat-heading">
+        <h2 id="cat-heading">Danh muc</h2>
+        <ul data-testid="cm-category-list">
+          <li>Ban phim</li>
+          <li>Chuot</li>
+          <li>Man hinh</li>
+        </ul>
+      </section>
+
+      <section id="products" aria-labelledby="sp-heading">
+        <h2 id="sp-heading">San pham</h2>
+        <div class="cm-grid" data-testid="cm-product-table">
+          <article class="cm-card" data-testid="cm-product-row" data-sku="KB-01">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Ban phim co Keychron K2" width="220" height="140" />
+              <figcaption>KB-01</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Keychron K2</h3>
+            <p class="cm-card-category">Ban phim</p>
+            <p class="cm-card-price">1 890 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="KB-02">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Phim Akko 3087 hong trang" width="220" height="140" />
+              <figcaption>KB-02</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Akko 3087</h3>
+            <p class="cm-card-category">Ban phim</p>
+            <p class="cm-card-price">1 290 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="KB-03">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Phim Leopold FC660M nho gon" width="220" height="140" />
+              <figcaption>KB-03</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Leopold FC660M</h3>
+            <p class="cm-card-category">Ban phim</p>
+            <p class="cm-card-price">2 750 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="MS-01">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Chuot khong day Logitech M331" width="220" height="140" />
+              <figcaption>MS-01</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Logitech M331</h3>
+            <p class="cm-card-category">Chuot</p>
+            <p class="cm-card-price">290 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="MS-02">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Chuot game Razer Viper den" width="220" height="140" />
+              <figcaption>MS-02</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Razer Viper</h3>
+            <p class="cm-card-category">Chuot</p>
+            <p class="cm-card-price">990 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="MS-03">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Chuot im lang Xiaomi Silent" width="220" height="140" />
+              <figcaption>MS-03</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Xiaomi Silent</h3>
+            <p class="cm-card-category">Chuot</p>
+            <p class="cm-card-price">250 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="MN-01">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Man hinh Dell 24 inch Full HD" width="220" height="140" />
+              <figcaption>MN-01</figcaption>
+            </figure>
+            <h3 class="cm-card-title">Dell 24 inch</h3>
+            <p class="cm-card-category">Man hinh</p>
+            <p class="cm-card-price">3 200 000 d</p>
+          </article>
+
+          <article class="cm-card" data-testid="cm-product-row" data-sku="MN-02">
+            <figure>
+              <img src="https://placehold.co/220x140" alt="Man hinh LG UltraFine 4K" width="220" height="140" />
+              <figcaption>MN-02</figcaption>
+            </figure>
+            <h3 class="cm-card-title">LG UltraFine</h3>
+            <p class="cm-card-category">Man hinh</p>
+            <p class="cm-card-price">8 500 000 d</p>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table class="cm-table" data-testid="cm-inventory-table">
+            <caption>Danh sach san pham CORE</caption>
+            <thead>
+              <tr>
+                <th scope="col">SKU</th>
+                <th scope="col">Ten</th>
+                <th scope="col">Danh muc</th>
+                <th scope="col">Gia</th>
+                <th scope="col">So luong</th>
+                <th scope="col">Anh</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-testid="cm-product-row" data-sku="KB-01">
+                <td>KB-01</td><td>Keychron K2</td><td>Ban phim</td><td>1890000</td><td>3</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Phim co Keychron K2 mau den" width="120" height="80" /><figcaption>KB-01</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="KB-02">
+                <td>KB-02</td><td>Akko 3087</td><td>Ban phim</td><td>1290000</td><td>5</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Phim Akko 3087 hong trang" width="120" height="80" /><figcaption>KB-02</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="KB-03">
+                <td>KB-03</td><td>Leopold FC660M</td><td>Ban phim</td><td>2750000</td><td>2</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Phim Leopold FC660M nho gon" width="120" height="80" /><figcaption>KB-03</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="MS-01">
+                <td>MS-01</td><td>Logitech M331</td><td>Chuot</td><td>290000</td><td>10</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Chuot khong day Logitech M331" width="120" height="80" /><figcaption>MS-01</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="MS-02">
+                <td>MS-02</td><td>Razer Viper</td><td>Chuot</td><td>990000</td><td>4</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Chuot game Razer Viper den" width="120" height="80" /><figcaption>MS-02</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="MS-03">
+                <td>MS-03</td><td>Xiaomi Silent</td><td>Chuot</td><td>250000</td><td>8</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Chuot im lang Xiaomi Silent" width="120" height="80" /><figcaption>MS-03</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="MN-01">
+                <td>MN-01</td><td>Dell 24 inch</td><td>Man hinh</td><td>3200000</td><td>2</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Man hinh Dell 24 inch Full HD" width="120" height="80" /><figcaption>MN-01</figcaption></figure></td>
+              </tr>
+              <tr data-testid="cm-product-row" data-sku="MN-02">
+                <td>MN-02</td><td>LG UltraFine</td><td>Man hinh</td><td>8500000</td><td>1</td>
+                <td><figure><img src="https://placehold.co/120x80" alt="Man hinh LG UltraFine 4K" width="120" height="80" /><figcaption>MN-02</figcaption></figure></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>Gioi thieu</h2>
+        <p>
+          Day la bai tap dau tien cua minh ve HTML ngay nghia. Minh hoc cach
+          dung the nav, table va form cho trang CampusMart.
+        </p>
+
+        <h3>Lien he</h3>
+        <form action="#" method="get">
+          <p>
+            <label for="contact-name">Ho ten</label>
+            <input id="contact-name" name="contact_name" type="text" required />
+          </p>
+          <p>
+            <label for="contact-msg">Noi dung</label>
+            <textarea id="contact-msg" name="contact_msg" rows="4" required></textarea>
+          </p>
+          <p>
+            <button type="submit">Gui</button>
+          </p>
+        </form>
+      </section>
+
+      <section id="subscribe">
+        <h2>Dang ky nhan tin</h2>
+        <form data-testid="cm-subscribe-form" action="#" method="get">
+          <fieldset>
+            <legend>Dang ky nhan tin</legend>
+            <p>
+              <label for="sub-name">Ho ten</label>
+              <input id="sub-name" name="name" type="text" required minlength="2" />
+            </p>
+            <p>
+              <label for="sub-email">Email</label>
+              <input id="sub-email" name="email" type="email" required />
+            </p>
+            <p>
+              <label for="sub-category">Danh muc quan tam</label>
+              <select id="sub-category" name="category_id" required>
+                <option value="">-- Chon danh muc --</option>
+                <option value="1">Ban phim</option>
+                <option value="2">Chuot</option>
+                <option value="3">Man hinh</option>
+              </select>
+            </p>
+            <p>
+              <button type="submit">Dang ky</button>
+            </p>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>CSE391 — CampusMart UI — Buoi 6</p>
+    </footer>
+
+    <!-- CM_EXPECT product_count=8 inventory_value=41380000 js_files=data.js,app.js -->
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
